@@ -1,0 +1,45 @@
+[
+  {
+    "id": 101,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAQcHFVUQ27Ptc223UjSFUOAhfr3tOzJnkoA&s",
+    "title": " News 1",
+    "description": "This is the description for breaking news 1.",
+    "content": "News 3 futere of space exploration is here. Its s faster more efficient then ever",
+    "category": "Texnology"
+  },
+  {
+    "id": 102,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAQcHFVUQ27Ptc223UjSFUOAhfr3tOzJnkoA&s",
+    "title": "News 2",
+    "description": "This is the description for breaking news 2.",
+    "content": "News 3 futere of space exploration is here. Its s faster more efficient then ever",
+    "category": "AI"
+  },
+
+  {
+    "id": 103,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAQcHFVUQ27Ptc223UjSFUOAhfr3tOzJnkoA&s",
+    "title": " News 3",
+    "description": "This is the description for breaking news 2.",
+    "content": "News 3 futere of space exploration is here. Its s faster more efficient then ever",
+    "category": "Global"
+  },
+
+  {
+    "id": 104,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAQcHFVUQ27Ptc223UjSFUOAhfr3tOzJnkoA&s",
+    "title": " News 4",
+    "description": "This is the description for breaking news 2.",
+    "content": "News 3 futere of space exploration is here. Its s faster more efficient then ever",
+    "category": "Space"
+  },
+
+  {
+    "id": 105,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAQcHFVUQ27Ptc223UjSFUOAhfr3tOzJnkoA&s",
+    "title": " The uzbek boxer won whe world chempionship",
+    "description": "This is the description for breaking news 2.",
+    "content": "News 3 futere of space exploration is here. Its s faster more efficient then ever",
+    "category": "Sport"
+  }
+]

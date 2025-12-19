@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "name": "Technology",
+    "value": "technology"
+  },
+
+  {
+    "id": 2,
+    "name": "Global",
+    "value": "global"
+  },
+
+  {
+    "id": 3,
+    "name": "Technology",
+    "value": "technology"
+  },
+  {
+    "id": 4,
+    "name": "Space",
+    "value": "space"
+  }
+]
