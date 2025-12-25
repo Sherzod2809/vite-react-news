@@ -1,15 +1,13 @@
 import { useQuery } from "@tanstack/react-query";
 
 export const useGetNewsById = (id) => {
-  const fetchNewsById = async (id) => {
-    const response = await fetch(`/src/mock/news.json `);
+  const fetchNewsById = async () => {
+    const response = await fetch(
+      `https://news-nextjs-fullstack.vercel.app/api/news/${id}`
+    );
     const data = await response.json();
 
-    const singleNews =
-      data?.length > 0
-        ? data.find((newsItem) => newsItem.id === Number(id))
-        : null;
-    return singleNews;
+    return data.data;
   };
 
   const { data, ...rest } = useQuery({

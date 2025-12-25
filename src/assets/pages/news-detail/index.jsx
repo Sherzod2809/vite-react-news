@@ -16,9 +16,9 @@ const NewDetailPage = () => {
   }
   return (
     <div className="flex flex-col items-center justify-center">
-      <img src={singleNews.image} alt={singleNews.title} />
+      <img src={singleNews.image_url} alt={singleNews.title} />
       <h1>{singleNews.title}</h1>
-      <p>{singleNews.descriptop}</p>
+      <p>{singleNews.description}</p>
       <p>{singleNews.content}</p>
     </div>
   );

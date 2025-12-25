@@ -5,7 +5,7 @@ import { useNavigate } from "react-router";
 import { Carousel, CarouselContent } from "./ui/carousel";
 
 const NewCard = ({ data }) => {
-  const { image, title, description, id } = data;
+  const { image_url, title, description, id } = data;
   const navigate = useNavigate();
 
   const handleClick = () => {
@@ -19,7 +19,7 @@ const NewCard = ({ data }) => {
     >
       <CardHeader className="w-full">
         <img
-          src={image}
+          src={image_url}
           alt={title}
           className="w-full h-full object-cover aspet-[16/9]"
         />
