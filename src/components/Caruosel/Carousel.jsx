@@ -1,7 +1,7 @@
 import useEmblaCarousel from "embla-carousel-react";
 import Autoplay from "embla-carousel-autoplay";
 import { useNavigate } from "react-router";
-// import "./styles.css";
+import "./style.css";
 
 const Carousel = (props) => {
   const navigate = useNavigate();
@@ -25,9 +25,9 @@ const Carousel = (props) => {
               onClick={() => handleNavigate(item.id)}
             >
               <img
-                src={item.image}
+                src={item.image_url}
                 alt={item.title}
-                // className="w-full h-full object-cover aspect-[16/9]"
+                className="w-full h-full object-cover aspect-[16/9]"
               />
               <div className="absolute bottom-0 left-0 right-0 bg-black bg-opacity-50 text-white p-4">
                 <h2 className="text-2xl font-bold">{item.title}</h2>

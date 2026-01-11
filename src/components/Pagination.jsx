@@ -1,6 +1,7 @@
 import React from "react";
 import {
   PaginationContent,
+  PaginationEllipsis,
   PaginationItem,
   PaginationLink,
   PaginationNext,
@@ -80,7 +81,7 @@ const Pagination = ({
           </PaginationItem>
         )}
 
-        {currentPage > totalPages - 1 && (
+        {currentPage < totalPages - 1 && (
           <>
             {currentPage < totalPages - 2 && (
               <PaginationItem>

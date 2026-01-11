@@ -13,11 +13,17 @@ const SLIDE_COUNT = 5;
 const SLIDES = Array.from(Array(SLIDE_COUNT).keys());
 
 const MainPage = () => {
-  const [celectedCategory, setSelectedCategory] = useState(null);
+  const [selectedCategory, setSelectedCategory] = useState(null);
   const [cuurrentPage, setCurrentPage] = useState(1);
+  const [searchQuery, setSearchQuery] = useState("");
+  const [searchInput, setSearchInput] = useState("");
+
+  console.log("searchQuery", searchQuery);
   const { data: news, isLoading } = useGetnews({
     page: cuurrentPage,
     limit: 12,
+    searchQuery,
+    selectedCategory,
   });
   const { data: categories, isLoading: categoriesLoading } = useGetCategories();
 
@@ -29,9 +35,15 @@ const MainPage = () => {
     setSelectedCategory(category);
   };
 
-  const filteredNews = celectedCategory
-    ? news.filter((item) => item.category === celectedCategory.name)
-    : news;
+  const handleSearch = (e) => {
+    e.preventDefault();
+    setSearchQuery(searchInput);
+    setCurrentPage(1);
+  };
+
+  // const filteredNews = celectedCategory
+  //   ? news.filter((item) => item.category === celectedCategory.name)
+  //   : news;
 
   if (isLoading || categoriesLoading)
     return (
@@ -43,8 +55,22 @@ const MainPage = () => {
   return (
     <>
       <header className="flex justify-between items-center p-4 bordber-b border-gray-300">
-        <h1 className="text-2xl font-bold">News</h1>
         <div className="flex gap items-center">
+          <form
+            onSubmit={handleSearch}
+            className="flex w-full justify-center mb-4"
+          >
+            <input
+              type="text"
+              value={searchInput}
+              onChange={(e) => setSearchInput(e.target.value)}
+              placeholder="Search news..."
+              className="border borger-gray-300 rounded-md focus:outline-none px-4 py-2"
+            />
+            <button variant="primary" className="ml-2" type="submit">
+              Search
+            </button>
+          </form>
           {categories.map((category) => {
             return (
               <Button
@@ -57,7 +83,6 @@ const MainPage = () => {
                     : "bg-white text-black"
                 )}
                 onClick={() => handleCategoryClick(category)}
-                // disabled={setSelectedCategory?.id === category.id}
               >
                 {category.name}
               </Button>
@@ -71,7 +96,7 @@ const MainPage = () => {
           return <NewCard key={newsItem.id} data={newsItem} />;
         })}
       </main>
-      {news?.pagination && news?.pagination.totalPages > 1 && (
+      {news?.pagination?.totalPages > 1 && (
         <Pagination
           currentPage={news?.pagination?.page}
           totalPages={news?.pagination?.totalPages}
